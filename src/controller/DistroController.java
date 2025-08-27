@@ -8,7 +8,7 @@ public class DistroController {
 		super();
 	}
 	
-	public String os() {
+	private String os() {
 		return System.getProperty("os.name");
 	}
 	
